@@ -1,0 +1,6 @@
+{
+  "name": "Quiz ITrivia",
+  "description": "An interactive IT-related trivia game featuring single-player and multiplayer modes, Easy/Medium/Hard difficulty tiers, Firestore persistence, satisfaction feedback, and an Admin management dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
